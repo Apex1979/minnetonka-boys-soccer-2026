@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Minnetonka Varsity Soccer 2026</string>
+			<key>PayloadIdentifier</key>
+			<string>com.minnetonkasoccer.2026.Varsity.calendar</string>
+			<key>PayloadType</key>
+			<string>com.apple.subscribedcalendar.account</string>
+			<key>PayloadUUID</key>
+			<string>5F0EF232-81BF-4DBB-84B2-2674015CABA6</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>SubCalAccountDescription</key>
+			<string>Minnetonka Varsity Soccer 2026</string>
+			<key>SubCalAccountHostName</key>
+			<string>https://raw.githubusercontent.com/Apex1979/minnetonka-boys-soccer-2026/main/Install-Varsity.ics</string>
+			<key>SubCalAccountUseSSL</key>
+			<true/>
+		</dict>
+	</array>
+	<key>PayloadDisplayName</key>
+	<string>Minnetonka Varsity Soccer 2026</string>
+	<key>PayloadIdentifier</key>
+	<string>com.minnetonkasoccer.2026.Varsity</string>
+	<key>PayloadOrganization</key>
+	<string>Minnetonka Boys Soccer</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>D1E282F8-180A-44A0-96F3-1A0426997070</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
